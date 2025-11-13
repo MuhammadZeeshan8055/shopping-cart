@@ -17,8 +17,18 @@ export const CartProvider = ({ children }) => {
         });	
     }
 
+    const removeFromCart = (id) => {
+        setCart((prev) => prev.filter((item) => item.id != id))
+    }
+
+    const updQty = (id, qty) => {
+        setCart((prev) => prev.map((item) => item.id == id ? {...item, qty} : item ))
+    }
+
+    const cartTotal = cart.reduce((acc, item) => acc + item.price * item.qty, 0)
+
     return (
-        <CartContext.Provider value={{ cart, addToCart }}>
+        <CartContext.Provider value={{ cart, addToCart, removeFromCart, updQty, cartTotal }}>
             {children}
         </CartContext.Provider>
     );

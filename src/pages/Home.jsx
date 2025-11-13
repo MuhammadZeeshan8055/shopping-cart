@@ -4,22 +4,22 @@ const products = [
     {
         id: 1,
         name: 'Laptop', 
-        price: '$800'  
+        price: '800'  
     },
     {
         id: 2,
         name: 'Laptop 2', 
-        price: '$400'  
+        price: '400'  
     },
     {
         id: 3,
         name: 'Laptop 3', 
-        price: '$300'  
+        price: '300'  
     },
     {
         id: 4,
         name: 'Laptop 4', 
-        price: '$900'  
+        price: '900'  
     }
 
 ]
